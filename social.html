@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moda Social | UrbanStyle</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h1>UrbanStyle</h1>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="social.html">Social</a>
+        <a href="esportiva.html">Esportiva</a>
+        <a href="calcados.html">Calçados</a>
+        <a href="carrinho.html">
+            🛒 Carrinho <span id="contador">0</span>
+        </a>
+    </nav>
+</header>
+
+<h2 class="titulo">Moda Social</h2>
+
+<section class="produtos">
+    <div class="card">
+        <img src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg?auto=compress&cs=tinysrgb&w=600" alt="">
+        <h3>Camisa Social Branca</h3>
+        <p>US$ 45.00</p>
+        <button onclick="adicionarCarrinho('Camisa Social Branca', 45)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/1043473/pexels-photo-1043473.jpeg?auto=compress&cs=tinysrgb&w=600" alt="">
+        <h3>Camisa Social Azul</h3>
+        <p>US$ 48.00</p>
+        <button onclick="adicionarCarrinho('Camisa Social Azul', 48)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="/img/calca preta.jpg" alt="">
+        <h3>Calça Social Preta</h3>
+        <p>US$ 55.00</p>
+        <button onclick="adicionarCarrinho('Calça Social Preta', 55)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="./img/calca cinza.jpg" alt="">
+        <h3>Calça Social Cinza</h3>
+        <p>US$ 57.00</p>
+        <button onclick="adicionarCarrinho('Calça Social Cinza', 57)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="./img/blazer preto.webp" alt="">
+        <h3>Blazer Preto</h3>
+        <p>US$ 95.00</p>
+        <button onclick="adicionarCarrinho('Blazer Preto', 95)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="./img/img1.jpg" alt="">
+        <h3>Blazer Azul</h3>
+        <p>US$ 98.00</p>
+        <button onclick="adicionarCarrinho('Blazer Azul', 98)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/1043477/pexels-photo-1043477.jpeg?auto=compress&cs=tinysrgb&w=600" alt="">
+        <h3>Gravata Elegante</h3>
+        <p>US$ 20.00</p>
+        <button onclick="adicionarCarrinho('Gravata Elegante', 20)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="./img/cinto.jpg" alt="">
+        <h3>Cinto Social</h3>
+        <p>US$ 18.00</p>
+        <button onclick="adicionarCarrinho('Cinto Social', 18)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="./img/sapato social.jpg" alt="">
+        <h3>Sapato Social</h3>
+        <p>US$ 70.00</p>
+        <button onclick="adicionarCarrinho('Sapato Social', 70)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="./img/terno.jpg" alt="">
+        <h3>Terno Completo</h3>
+        <p>US$ 180.00</p>
+        <button onclick="adicionarCarrinho('Terno Completo', 180)">Comprar</button>
+    </div>
+</section>
+
+<footer>
+    <p>Instagram | Facebook | WhatsApp</p>
+    <p>Desenvolvido por Matheus Silva Freitas © 2026</p>
+</footer>
+
+<script src="./js/script.js"></script>
+<script src="./js/carrinho.js"></script>
+
+</body>
+</html>

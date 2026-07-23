@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moda Esportiva | UrbanStyle</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h1>UrbanStyle</h1>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="social.html">Social</a>
+        <a href="esportiva.html">Esportiva</a>
+        <a href="calcados.html">Calçados</a>
+        <a href="carrinho.html">
+            🛒 Carrinho <span id="contador">0</span>
+        </a>
+    </nav>
+</header>
+
+<h2 class="titulo">Moda Esportiva</h2>
+
+<section class="produtos">
+    <div class="card">
+        <img src="https://images.pexels.com/photos/934070/pexels-photo-934070.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Camiseta Dry Fit">
+        <h3>Camiseta Dry Fit</h3>
+        <p>US$ 30.00</p>
+        <button onclick="adicionarCarrinho('Camiseta Dry Fit', 30)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/1043473/pexels-photo-1043473.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Regata Esportiva">
+        <h3>Regata Esportiva</h3>
+        <p>US$ 28.00</p>
+        <button onclick="adicionarCarrinho('Regata Esportiva', 28)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/7679720/pexels-photo-7679720.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Short Fitness">
+        <h3>Short Fitness</h3>
+        <p>US$ 35.00</p>
+        <button onclick="adicionarCarrinho('Short Fitness', 35)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/934070/pexels-photo-934070.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Calça Legging">
+        <h3>Calça Legging</h3>
+        <p>US$ 40.00</p>
+        <button onclick="adicionarCarrinho('Calça Legging', 40)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/1884584/pexels-photo-1884584.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Jaqueta Esportiva">
+        <h3>Jaqueta Esportiva</h3>
+        <p>US$ 65.00</p>
+        <button onclick="adicionarCarrinho('Jaqueta Esportiva', 65)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/994523/pexels-photo-994523.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Moletom Fitness">
+        <h3>Moletom Fitness</h3>
+        <p>US$ 60.00</p>
+        <button onclick="adicionarCarrinho('Moletom Fitness', 60)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Top Esportivo">
+        <h3>Top Esportivo</h3>
+        <p>US$ 25.00</p>
+        <button onclick="adicionarCarrinho('Top Esportivo', 25)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/934070/pexels-photo-934070.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Conjunto Fitness">
+        <h3>Conjunto Fitness</h3>
+        <p>US$ 80.00</p>
+        <button onclick="adicionarCarrinho('Conjunto Fitness', 80)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/7679720/pexels-photo-7679720.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Bermuda Esportiva">
+        <h3>Bermuda Esportiva</h3>
+        <p>US$ 32.00</p>
+        <button onclick="adicionarCarrinho('Bermuda Esportiva', 32)">Comprar</button>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/1884584/pexels-photo-1884584.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Agasalho Esportivo">
+        <h3>Agasalho Esportivo</h3>
+        <p>US$ 90.00</p>
+        <button onclick="adicionarCarrinho('Agasalho Esportivo', 90)">Comprar</button>
+    </div>
+</section>
+
+<footer>
+    <p>Instagram | Facebook | WhatsApp</p>
+    <p>Desenvolvido por Matheus Silva Freitas © 2026</p>
+</footer>
+
+<script src="./js/script.js"></script>
+<script src="./js/carrinho.js"></script>
+
+</body>
+</html>

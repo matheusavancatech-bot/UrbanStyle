@@ -1,0 +1,333 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+    background:#111;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+}
+
+.logo h1{
+    color:#ff6600;
+}
+
+nav{
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ff6600;
+}
+
+#contador{
+    background:red;
+    color:white;
+    border-radius:50%;
+    padding:2px 8px;
+    font-size:12px;
+}
+
+/* ===========================
+   SLIDER
+=========================== */
+
+.slider{
+    width:100%;
+}
+
+.slider img{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+}
+
+/* ===========================
+   TÍTULOS
+=========================== */
+
+.titulo{
+    text-align:center;
+    margin:30px;
+    font-size:32px;
+}
+
+.boas-vindas{
+    text-align:center;
+    padding:40px;
+}
+
+.boas-vindas h2{
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.boas-vindas p{
+    font-size:18px;
+}
+
+/* ===========================
+   PRODUTOS
+=========================== */
+
+.produtos,
+.categorias{
+    width:90%;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap:25px;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:15px;
+}
+
+.card p{
+    margin:0 15px;
+    color:#ff6600;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.card button{
+    width:90%;
+    margin:15px;
+    padding:12px;
+    background:#ff6600;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.card button:hover{
+    background:#e65c00;
+}
+
+/* ===========================
+   CARRINHO
+=========================== */
+
+.carrinho{
+    width:90%;
+    margin:30px auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+th{
+    background:#111;
+    color:white;
+}
+
+th, td{
+    padding:15px;
+    border:1px solid #ddd;
+    text-align:center;
+}
+
+.totais{
+    margin-top:20px;
+    text-align:right;
+}
+
+.totais h3{
+    margin-top:10px;
+}
+
+.carrinho button{
+    padding:12px 20px;
+    background:red;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+/* ===========================
+   CHECKOUT
+=========================== */
+
+.checkout{
+    width:400px;
+    max-width:90%;
+    margin:40px auto;
+    display:flex;
+    flex-direction:column;
+}
+
+.checkout input{
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+.checkout button{
+    padding:15px;
+    background:green;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.checkout button:hover{
+    background:#006600;
+}
+
+/* ===========================
+   MODAL
+=========================== */
+
+#modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.7);
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+}
+
+.modal-conteudo{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    width:350px;
+    text-align:center;
+}
+
+.modal-conteudo button{
+    margin-top:20px;
+    padding:10px 20px;
+    background:#ff6600;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+/* ===========================
+   CHATBOT
+=========================== */
+
+#chatbot{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#ff6600;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+    cursor:pointer;
+    box-shadow:0 0 10px rgba(0,0,0,.3);
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+footer p{
+    margin:5px;
+}
+
+/* ===========================
+   RESPONSIVO
+=========================== */
+
+@media(max-width:768px){
+    header{
+        flex-direction:column;
+        gap:20px;
+    }
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    .slider img{
+        height:220px;
+    }
+    .titulo{
+        font-size:26px;
+    }
+    .boas-vindas h2{
+        font-size:28px;
+    }
+    table{
+        font-size:14px;
+    }
+}

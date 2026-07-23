@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanStyle</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h1>UrbanStyle</h1>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="social.html">Social</a>
+        <a href="esportiva.html">Esportiva</a>
+        <a href="calcados.html">Calçados</a>
+        <a href="carrinho.html">
+            🛒 Carrinho <span id="contador">0</span>
+        </a>
+    </nav>
+</header>
+
+<section class="slider">
+    <img id="banner" src="https://images.pexels.com/photos/1884584/pexels-photo-1884584.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Banner">
+</section>
+
+<section class="boas-vindas">
+    <h2>Bem-vindo à UrbanStyle</h2>
+    <p>As melhores roupas sociais, esportivas e calçados.</p>
+</section>
+
+<section class="categorias">
+    <div class="card">
+        <img src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Moda Social">
+        <h3>Moda Social</h3>
+        <a href="social.html"><button>Ver Produtos</button></a>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/934070/pexels-photo-934070.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Moda Esportiva">
+        <h3>Moda Esportiva</h3>
+        <a href="esportiva.html"><button>Ver Produtos</button></a>
+    </div>
+    <div class="card">
+        <img src="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Calçados">
+        <h3>Calçados</h3>
+        <a href="calcados.html"><button>Ver Produtos</button></a>
+    </div>
+</section>
+
+<div id="modal">
+    <div class="modal-conteudo">
+        <h2>Antes de sair...</h2>
+        <p>Ganhe 10% OFF na primeira compra.</p>
+        <button onclick="fecharModal()">Fechar</button>
+    </div>
+</div>
+
+<div id="chatbot">💬</div>
+
+<footer>
+    <p>Instagram | Facebook | WhatsApp</p>
+    <p>Desenvolvido por Matheus Silva Freitas © 2026</p>
+</footer>
+
+<script src="./js/script.js"></script>
+<script src="./js/carrinho.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho | UrbanStyle</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h1>UrbanStyle</h1>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="social.html">Social</a>
+        <a href="esportiva.html">Esportiva</a>
+        <a href="calcados.html">Calçados</a>
+        <a href="carrinho.html">Carrinho</a>
+    </nav>
+</header>
+
+<h2 class="titulo">Carrinho de Compras</h2>
+
+<section class="carrinho">
+    <table>
+        <thead>
+            <tr>
+                <th>Produto</th>
+                <th>Preço (US$)</th>
+                <th>Ação</th>
+            </tr>
+        </thead>
+        <tbody id="listaCarrinho"></tbody>
+    </table>
+
+    <div class="totais">
+        <h3>Total em Dólar</h3>
+        <p id="totalUSD">US$ 0.00</p>
+        <h3>Total em Real</h3>
+        <p id="totalBRL">R$ 0,00</p>
+    </div>
+
+    <button onclick="limparCarrinho()">Limpar Carrinho</button>
+</section>
+
+<section class="checkout">
+    <h2>Finalizar Compra</h2>
+    <input type="text" id="nome" placeholder="Digite seu nome"><br><br>
+    <input type="email" id="email" placeholder="Digite seu e-mail"><br><br>
+    <button onclick="finalizarCompra()">Finalizar Compra</button>
+</section>
+
+<footer>
+    <p>Instagram | Facebook | WhatsApp</p>
+    <p>Desenvolvido por Matheus Silva Freitas © 2026</p>
+</footer>
+
+<script src="./js/script.js"></script>
+<script src="./js/carrinho.js"></script>
+<script type="module" src="./js/firebase.js"></script>
+
+</body>
+</html>
